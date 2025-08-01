@@ -1,2 +1,2 @@
-# SpazzyMcSpaz.github.io
+# Hi!
 Umm... IDK!
